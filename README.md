@@ -4,9 +4,13 @@
 
 ## ดาวน์โหลด
 
-**[⬇️ ดาวน์โหลด POE Bear Buddy v0.1.0 (55.4 MB)](https://github.com/DejavuShot/POE-Bear-Buddy/releases/download/v0.1.0-beta/POE_Bear_Buddy_Public_Beta_v0.1.0_Windows_x64_Clean.zip)**
+**[⬇️ ดาวน์โหลด POE Bear Buddy v0.1.1 — Setup Wizard Beta (55.4 MB)](https://github.com/DejavuShot/POE-Bear-Buddy/releases/download/v0.1.1-beta/POE_Bear_Buddy_Public_Beta_v0.1.1_Windows_x64.zip)**
 
-แตก ZIP แล้วเปิด `POE Bear Buddy.exe` ไม่ต้องโหลด Source code และไม่ต้องติดตั้ง .NET เพิ่ม
+ปิดรุ่นเก่าก่อน แตก ZIP แล้วเปิด `POE Bear Buddy.exe` ไม่ต้องโหลด Source code และไม่ต้องติดตั้ง .NET เพิ่ม
+
+**ใหม่:** Setup Wizard จะเปิดตอนเริ่มใช้งานครั้งแรก ให้เลือกลีก → เลือกคอนเทนต์ → ตั้งกรอบ → ลองสแกนทีละขั้น และข้ามหรือกลับมาเปิดใหม่ได้ที่ปุ่ม **เริ่มตั้งค่าทีละขั้น** การตั้งค่าเดิมยังอยู่
+
+[รายละเอียด v0.1.1](https://github.com/DejavuShot/POE-Bear-Buddy/releases/tag/v0.1.1-beta) · [ย้อนกลับรุ่น v0.1.0](https://github.com/DejavuShot/POE-Bear-Buddy/releases/tag/v0.1.0-beta)
 
 ## เริ่มใช้งานครั้งแรก (3 ขั้นตอน)
 
@@ -76,7 +80,7 @@
 - Public Beta ยังอาจมีบั๊ก และราคาตลาดอาจเปลี่ยนได้
 - จับภาพเมื่อผู้ใช้กดปุ่มเอง ไม่อ่านหน่วยความจำเกม ไม่แก้ไฟล์เกม ไม่กดแทนผู้เล่น
 - EXE ยังไม่ได้ลงนามดิจิทัล SmartScreen อาจเตือน ตรวจสอบค่า SHA-256 และสแกนไฟล์ด้วย Windows Security ก่อนใช้ ไม่ควรปิดระบบป้องกัน
-- SHA-256 ZIP: `955f7c40343a46615299be6389da7e9c972bdfe654802913231a97f8283e01e9`
+- SHA-256 ZIP: `f4d747d5fcef75f73cab223146639182b3a8aa6b9126ad69ad11e96fdf5b3972`
 - ไม่มีการรับรองโดย Grinding Gear Games
 
 ## Credits / Creator
