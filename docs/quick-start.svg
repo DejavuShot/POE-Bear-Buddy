@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="800" viewBox="0 0 1180 800" role="img" aria-labelledby="title desc">
+<title id="title">POE Bear Buddy — ภาพตัวอย่างตั้งกรอบสแกน</title><desc id="desc">เลือกลีกและโหมด ตั้งกรอบหัวหน้าต่างสีเขียวและรายการรางวัลสีทอง ทั้งใน Ritual และ Expedition</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#272e38" stroke="#57616b" stroke-width="1"/></pattern></defs>
+<rect width="1180" height="800" rx="22" fill="#171b22"/><g font-family="Segoe UI,Noto Sans Thai,Tahoma,sans-serif" fill="#f4ede4">
+<text x="34" y="47" font-size="30" font-weight="700" fill="#f4c777">POE BEAR BUDDY • Quick Start</text>
+<text x="34" y="78" font-size="18" fill="#b9c2cd">ภาพจำลองตำแหน่งกรอบ (ไม่ใช่ภาพหน้าจอจริง) · ลากให้ตรงกับหน้าจอของคุณ</text>
+<rect x="30" y="100" width="1120" height="159" rx="14" fill="#29231f" stroke="#644b38"/>
+<text x="51" y="132" font-size="21" font-weight="700">1 | เปิดแอป เลือกลีก และเลือกรางวัลที่จะสแกน</text>
+<rect x="52" y="149" width="484" height="39" rx="7" fill="#3a3028"/><text x="68" y="176" font-size="18">Conquerors of Wraeclast ▾</text>
+<rect x="552" y="149" width="175" height="39" rx="7" fill="#684830"/><text x="571" y="176" font-size="18">อัปเดตราคา</text>
+<rect x="53" y="205" width="230" height="35" rx="7" fill="#684830"/><text x="68" y="230" font-size="17">ตั้งกรอบ Ritual</text>
+<rect x="297" y="205" width="238" height="35" rx="7" fill="#684830"/><text x="312" y="230" font-size="17">ตั้งกรอบ Expedition</text>
+<text x="553" y="227" font-size="17" fill="#c9b7a5">เลือกโหมด → กลับเกม → Ctrl+F8</text>
+<text x="32" y="292" font-size="22" font-weight="700">2 | ลากกรอบ 2 จุดบนภาพที่โปรแกรมจับให้</text>
+<rect x="30" y="309" width="550" height="355" rx="13" fill="#202733" stroke="#465364"/><rect x="600" y="309" width="550" height="355" rx="13" fill="#202733" stroke="#465364"/>
+<text x="49" y="341" font-size="20" font-weight="700" fill="#f4c777">Ritual</text><text x="619" y="341" font-size="20" font-weight="700" fill="#f4c777">Expedition</text>
+<rect x="65" y="353" width="480" height="274" rx="7" fill="#10141a"/><rect x="635" y="353" width="480" height="274" rx="7" fill="#10141a"/>
+<text x="303" y="386" text-anchor="middle" font-size="21">Favours</text><rect x="244" y="363" width="120" height="30" rx="3" fill="none" stroke="#65e7a0" stroke-width="3"/>
+<rect x="125" y="407" width="360" height="180" fill="url(#grid)"/><rect x="123" y="405" width="364" height="184" fill="none" stroke="#f5ce60" stroke-width="3"/>
+<rect x="132" y="414" width="23" height="22" rx="3" fill="#b38642"/><rect x="254" y="444" width="22" height="24" rx="3" fill="#796bb1"/><rect x="373" y="504" width="24" height="24" rx="3" fill="#5d9e87"/>
+<text x="305" y="614" font-size="16" text-anchor="middle" fill="#a2b1ba">กรอบช่องไอเทมทั้งหมด · นับแถว/คอลัมน์จริง</text>
+<text x="875" y="386" text-anchor="middle" font-size="19">Runeshape Combinations</text><rect x="725" y="363" width="300" height="30" rx="3" fill="none" stroke="#65e7a0" stroke-width="3"/>
+<rect x="663" y="405" width="424" height="180" rx="3" fill="none" stroke="#f5ce60" stroke-width="3"/>
+<rect x="670" y="413" width="410" height="28" rx="3" fill="#303b44"/><circle cx="687" cy="427" r="6" fill="#617e9d"/><circle cx="707" cy="427" r="6" fill="#617e9d"/><circle cx="727" cy="427" r="6" fill="#617e9d"/><rect x="759" y="424" width="110" height="7" rx="3" fill="#adb4b9"/><rect x="670" y="446" width="410" height="28" rx="3" fill="#303b44"/><circle cx="687" cy="460" r="6" fill="#617e9d"/><circle cx="707" cy="460" r="6" fill="#617e9d"/><circle cx="727" cy="460" r="6" fill="#617e9d"/><rect x="759" y="457" width="118" height="7" rx="3" fill="#adb4b9"/><rect x="670" y="479" width="410" height="28" rx="3" fill="#303b44"/><circle cx="687" cy="493" r="6" fill="#617e9d"/><circle cx="707" cy="493" r="6" fill="#617e9d"/><circle cx="727" cy="493" r="6" fill="#617e9d"/><rect x="759" y="490" width="126" height="7" rx="3" fill="#adb4b9"/><rect x="670" y="512" width="410" height="28" rx="3" fill="#303b44"/><circle cx="687" cy="526" r="6" fill="#617e9d"/><circle cx="707" cy="526" r="6" fill="#617e9d"/><circle cx="727" cy="526" r="6" fill="#617e9d"/><rect x="759" y="523" width="134" height="7" rx="3" fill="#adb4b9"/><rect x="670" y="545" width="410" height="28" rx="3" fill="#303b44"/><circle cx="687" cy="559" r="6" fill="#617e9d"/><circle cx="707" cy="559" r="6" fill="#617e9d"/><circle cx="727" cy="559" r="6" fill="#617e9d"/><rect x="759" y="556" width="142" height="7" rx="3" fill="#adb4b9"/>
+<text x="875" y="614" font-size="16" text-anchor="middle" fill="#a2b1ba">กรอบรายการรางวัลทั้งหมด ไม่รวมคำอธิบายอื่น</text>
+<text x="51" y="650" font-size="16" fill="#65e7a0">① เขียว: หัวหน้าต่าง</text><text x="295" y="650" font-size="16" fill="#f5ce60">② ทอง: รางวัลทั้งหมด</text>
+<text x="621" y="650" font-size="16" fill="#65e7a0">① เขียว: หัวหน้าต่าง</text><text x="865" y="650" font-size="16" fill="#f5ce60">② ทอง: รางวัลทั้งหมด</text>
+<rect x="30" y="682" width="1120" height="91" rx="13" fill="#29231f" stroke="#644b38"/>
+<text x="52" y="714" font-size="21" font-weight="700">3 | บันทึก → กลับเกม → Ctrl+F8 เพื่อเช็กราคา</text>
+<text x="52" y="749" font-size="18">Ctrl+F9 ซ่อนราคา · ตั้งกรอบใหม่เฉพาะเมื่อเปลี่ยนความละเอียดหรือหน้าต่างเกม</text>
+</g></svg>
